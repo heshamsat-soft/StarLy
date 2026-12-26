@@ -10,9 +10,9 @@
     {
       "name": "Naseem Lite",
       "package": "enigma2-plugin-skins-naseem-lite",
-      "version": "1.7",
-      "file": "enigma2-plugin-skins-naseem-lite_1.7_all.ipk",
-      "sha256": "ce1d6164ecac27ec5b7e10a778ed44793c7f003d0c221101318fc823a3d9fe4b",
+      "version": "1.8",
+      "file": "enigma2-plugin-skins-naseem-lite_1.8_all.ipk",
+      "sha256": "fc401252bcb64b579e5b0bd717d6fff145f46d38063c59af8581ec974e9a2497",
       "python": "3 فقط",
       "images": "OpenATV، OpenPLi، OpenViX، OpenBH"
     }
