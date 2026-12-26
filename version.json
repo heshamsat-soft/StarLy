@@ -3,9 +3,9 @@
     {
       "name": "StarLY",
       "package": "enigma2-plugin-extensions-starly",
-      "version": "1.9",
-      "file": "enigma2-plugin-extensions-starly_1.9_all.ipk",
-      "sha256": "e61100973a627e3ad9d339c2a83e07b18fea74c1d0a0184c42ea21f1c499e047"
+      "version": "2.0",
+      "file": "enigma2-plugin-extensions-starly_2.0_all.ipk",
+      "sha256": "eb6c811972f60fdb121bc2c3fca69a2e15a40e39daf51a76727f8e472dcb5a75"
     },
     {
       "name": "Naseem Lite",
