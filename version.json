@@ -1,0 +1,20 @@
+{
+  "packages": [
+    {
+      "name": "StarLY",
+      "package": "enigma2-plugin-extensions-starly",
+      "version": "1.9",
+      "file": "enigma2-plugin-extensions-starly_1.9_all.ipk",
+      "sha256": "6092576bd7a8eb670726a8a9ee066eefcb7a6126f9bc424fe9543d894c2ec9f7"
+    },
+    {
+      "name": "Naseem Lite",
+      "package": "enigma2-plugin-skins-naseem-lite",
+      "version": "1.3",
+      "file": "enigma2-plugin-skins-naseem-lite_1.3_all.ipk",
+      "sha256": "2e8ec0e1845c46346738998cb0bc10ac45391dfec2f5b6748c49a2be32edfa38",
+      "python": "3 فقط",
+      "images": "OpenATV، OpenPLi، OpenViX، OpenBH"
+    }
+  ]
+}
